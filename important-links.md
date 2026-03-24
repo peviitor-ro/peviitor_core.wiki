@@ -2,7 +2,9 @@
 
 2. endpointul  unde vin :  numărul total de joburi, toate companiile, un range de salariu și în ce valută e https://api.laurentiumarian.ro/mobile/total/
 
-3. website creat de Laur -- > https://joblio.ro/    
+3. website creat de Laur -- > https://joblio.ro/  
+
+4. Figma for search engine peviitor --> https://www.figma.com/design/G7RWf3wdZGZDpsKHrP3lu0/AoC-v2?node-id=0-1&p=f  
 
 
 
