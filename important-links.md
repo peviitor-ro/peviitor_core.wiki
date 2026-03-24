@@ -2,5 +2,7 @@
 
 2 endpointul  unde vin :  numărul total de joburi, toate companiile, un range de salariu și în ce valută e https://api.laurentiumarian.ro/mobile/total/
 
-https://joblio.ro/
+3. https://joblio.ro/
+
+
 
