@@ -8,5 +8,7 @@
 
 5. Test strategy link : https://github.com/TCs-for-Association-projects/Peviitor_TC/wiki/Test-strategy-peviitor.ro
 
+6.https://aistupidlevel.info/
+
 
 
