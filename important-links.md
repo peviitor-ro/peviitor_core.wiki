@@ -1,4 +1,4 @@
-1. pt testarea mobile search engine --> https://play.google.com/store/apps/details?id=com.laurentiu1990.Peviitor_native_app&hl=en-US&ah=5Jso4axf9xloQqkroa4iKt48giE&pli=1
+1. pt testarea mobile search engine : https://play.google.com/store/apps/details?id=com.laurentiu1990.Peviitor_native_app&hl=en-US&ah=5Jso4axf9xloQqkroa4iKt48giE&pli=1
 
 2. aplicatia search engine pe Android :  https://play.google.com/store/search?q=Peviitor&c=apps 
 
