@@ -8,7 +8,7 @@
 
 5. Figma for search engine peviitor: https://www.figma.com/design/G7RWf3wdZGZDpsKHrP3lu0/AoC-v2?node-id=0-1&p=f  
 
-6. Test strategy link : https://github.com/TCs-for-Association-projects/Peviitor_TC/wiki/Test-strategy-peviitor.ro
+6. Test strategy: https://github.com/peviitor-ro/idd    and https://github.com/TCs-for-Association-projects/Peviitor_TC/wiki/Test-strategy-peviitor.ro
 
 7. srs: file:///C:/Users/Diana/Desktop/proiecte/website_medical/live-doc-v1.0.0/Peviitor_SRS_Prezentare.html
 
@@ -21,6 +21,10 @@
 11. plan practica 4: https://github.com/peviitor-ro/practica-fsega
 
 12.  https://aistupidlevel.info/
+
+13. idd (infrastructure design document) --> https://github.com/peviitor-ro/idd
+
+14. sad (software architecture design :  https://github.com/peviitor-ro/sad
 
 
 
